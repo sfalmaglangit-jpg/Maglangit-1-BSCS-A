@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5e8fa">
+    <meta name="description" content="Your personal DearDiary dashboard.">
+
+    <title>Home | DearDiary</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a href="home.html" class="brand">
+                <span class="brand-icon">♡</span>
+                <span>DearDiary</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                type="button"
+            >
+                ☰
+            </button>
+
+            <nav class="navbar" id="mainNavbar">
+                <a href="home.html" class="nav-link active">Home</a>
+                <a href="write.html" class="nav-link">Write Diary</a>
+                <a href="memories.html" class="nav-link">My Memories</a>
+                <a href="about.html" class="nav-link">About</a>
+            </nav>
+            
+ <!-- HEART BUTTON: SETTINGS SHORTCUT -->
+            <a href="settings.html"
+               class="profile-link"
+               aria-label="Open Settings"
+               title="Settings">
+                <span class="profile-icon">♡</span>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-container">
+
+        <!-- WELCOME SECTION -->
+        <section class="hero dashboard-hero">
+
+            <div class="hero-content">
+                <span class="eyebrow">A LITTLE SPACE FOR YOU</span>
+
+                <h1>
+                    Hello, <span id="dashboardUsername">Dear Friend</span>!
+                    <span class="wave">♡</span>
+                </h1>
+
+                <p>
+                    Every day is a new page. Take a moment to write
+                    down your thoughts and make today's memories count.
+                </p>
+
+                <a href="write.html" class="btn btn-primary">
+                    Write Today's Entry
+                    <span>♡</span>
+                </a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="hero-circle">
+                    <span>Dear</span>
+                    <strong>Diary</strong>
+                    <span>♡</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+                <span class="stat-icon">📖</span>
+                <div>
+                    <p>Total Entries</p>
+                    <h2 id="totalEntries">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">♡</span>
+                <div>
+                    <p>Memories Saved</p>
+                    <h2 id="totalMemories">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">✿</span>
+                <div>
+                    <p>Days Writing</p>
+                    <h2 id="writingDays">0</h2>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- QUICK ACTIONS -->
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR PERSONAL SPACE</span>
+                    <h2>What would you like to do?</h2>
+                    <p>Choose a little activity for today.</p>
+                </div>
+            </div>
+
+            <div class="quick-actions">
+
+                <a href="write.html" class="action-card">
+                    <span class="action-icon">✎</span>
+                    <h3>Write a Diary</h3>
+                    <p>Express your thoughts and feelings.</p>
+                    <span class="action-arrow">→</span>
+                </a>
+
+                <a href="memories.html" class="action-card">
+                    <span class="action-icon">♡</span>
+                    <h3>View Memories</h3>
+                    <p>Look back at your saved moments.</p>
+                    <span class="action-arrow">→</span>
+                </a>
+
+                <a href="about.html" class="action-card">
+                    <span class="action-icon">✿</span>
+                    <h3>Explore DearDiary</h3>
+                    <p>Learn more about your little journal.</p>
+                    <span class="action-arrow">→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- RECENT ENTRIES -->
+        <section class="dashboard-section">
+
+            <div class="section-heading section-heading-row">
+                <div>
+                    <span class="eyebrow">LITTLE MOMENTS</span>
+                    <h2>Your Recent Entries</h2>
+                    <p>Your latest thoughts and memories.</p>
+                </div>
+
+                <a href="memories.html" class="text-link">
+                    See All →
+                </a>
+            </div>
+
+            <div class="recent-entries" id="recentEntries">
+
+                <div class="empty-state">
+                    <span class="empty-icon">♡</span>
+                    <h3>No diary entries yet</h3>
+                    <p>
+                        Your story starts with one little entry.
+                        Write something today!
+                    </p>
+
+                    <a href="write.html" class="btn btn-secondary">
+                        Create Your First Entry
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DAILY REMINDER -->
+        <section class="daily-reminder">
+            <span class="reminder-icon">✧</span>
+
+            <div>
+                <h3>A little reminder</h3>
+                <p>
+                    You don't have to have everything figured out.
+                    Just take things one day at a time. ♡
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 DearDiary. Made with love, just for you ♡</p>
+    </footer>
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top"
+        type="button"
+    >
+        ↑
+    </button>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

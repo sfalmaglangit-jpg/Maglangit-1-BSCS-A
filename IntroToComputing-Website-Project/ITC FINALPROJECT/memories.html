@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5e8fa">
+    <meta name="description" content="Look back at your saved memories in DearDiary.">
+
+    <title>My Memories | DearDiary</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a href="home.html" class="brand">
+                <span class="brand-icon">♡</span>
+                <span>DearDiary</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+            <nav class="navbar" id="mainNavbar">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="write.html" class="nav-link">Write Diary</a>
+                <a href="memories.html" class="nav-link active">My Memories</a>
+                <a href="about.html" class="nav-link">About</a>
+        
+            </nav>
+
+            <a href="settings.html" class="profile-link">
+                <span class="profile-icon">♡</span>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="page-container">
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="page-intro">
+            <span class="eyebrow">YOUR COLLECTION OF MOMENTS</span>
+
+            <h1>My Memories <span>♡</span></h1>
+
+            <p>
+                Every entry tells a story. Here you can revisit
+                the moments you've chosen to keep.
+            </p>
+
+            <a href="write.html" class="btn btn-primary">
+                Write a New Entry +
+            </a>
+        </section>
+
+        <!-- MEMORY SUMMARY -->
+        <section class="memory-summary">
+
+            <div class="summary-card">
+                <span class="summary-icon">📖</span>
+
+                <div>
+                    <p>Total Diary Entries</p>
+                    <h2 id="memoriesTotal">0</h2>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <span class="summary-icon">♡</span>
+
+                <div>
+                    <p>Your Saved Moments</p>
+                    <h2 id="memoriesCount">0</h2>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SEARCH AND FILTER -->
+        <section class="memory-controls">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">LOOK BACK AND REMEMBER</span>
+                    <h2>Your Diary Collection</h2>
+                </div>
+            </div>
+
+            <div class="memory-filters">
+
+                <div class="search-wrapper">
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        id="searchEntries"
+                        placeholder="Search your memories..."
+                        aria-label="Search diary entries"
+                    >
+                </div>
+
+                <select id="filterMood" aria-label="Filter by mood">
+                    <option value="">All Moods</option>
+                    <option value="Happy">😊 Happy</option>
+                    <option value="Loved">🥰 Loved</option>
+                    <option value="Excited">🤩 Excited</option>
+                    <option value="Calm">😌 Calm</option>
+                    <option value="Grateful">💗 Grateful</option>
+                    <option value="Sad">😢 Sad</option>
+                    <option value="Tired">😴 Tired</option>
+                    <option value="Anxious">😟 Anxious</option>
+                    <option value="Angry">😠 Angry</option>
+                    <option value="Confused">😵 Confused</option>
+                </select>
+
+                <select id="sortEntries" aria-label="Sort diary entries">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="title">Title A-Z</option>
+                </select>
+
+            </div>
+
+        </section>
+
+        <!-- DIARY ENTRIES -->
+        <section class="memory-list-section">
+
+            <div
+                class="memory-grid"
+                id="memoryEntries"
+            >
+
+                <div class="empty-state">
+                    <span class="empty-icon">♡</span>
+
+                    <h3>Your memories are waiting</h3>
+
+                    <p>
+                        You haven't saved any diary entries yet.
+                        Start writing and your memories will appear here.
+                    </p>
+
+                    <a href="write.html" class="btn btn-secondary">
+                        Write Your First Memory
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- NO SEARCH RESULTS -->
+            <div class="empty-state" id="noSearchResults" hidden>
+                <span class="empty-icon">⌕</span>
+
+                <h3>No memories found</h3>
+
+                <p>
+                    Try searching for another title, keyword, or mood.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- MEMORY REMINDER -->
+        <section class="writing-reminder">
+            <span class="reminder-icon">✧</span>
+
+            <div>
+                <h3>Little moments matter</h3>
+
+                <p>
+                    Someday, you'll look back at these pages and
+                    realize how far you've come. Keep your memories close. ♡
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 DearDiary. Made with love, just for you ♡</p>
+    </footer>
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top"
+    >
+        ↑
+    </button>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

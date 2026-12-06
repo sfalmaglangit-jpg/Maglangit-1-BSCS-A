@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5e8fa">
+    <meta name="description" content="Write your thoughts and save your memories with DearDiary.">
+
+    <title>Write Diary | DearDiary</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a href="home.html" class="brand">
+                <span class="brand-icon">♡</span>
+                <span>DearDiary</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+            <nav class="navbar" id="mainNavbar">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="write.html" class="nav-link active">Write Diary</a>
+                <a href="memories.html" class="nav-link">My Memories</a>
+                <a href="about.html" class="nav-link">About</a>
+
+            </nav>
+
+            <a href="settings.html" class="profile-link">
+                <span class="profile-icon">♡</span>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="page-container">
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="page-intro">
+            <span class="eyebrow">A NEW PAGE IN YOUR STORY</span>
+            <h1>Dear Diary, <span>♡</span></h1>
+            <p>
+                Take a deep breath and let your thoughts flow.
+                This little space is yours.
+            </p>
+        </section>
+
+        <!-- DIARY EDITOR -->
+        <section class="diary-editor-card">
+
+            <div class="editor-top">
+                <div>
+                    <span class="eyebrow">YOUR PRIVATE JOURNAL</span>
+                    <h2 id="editorHeading">Write a New Entry</h2>
+                </div>
+
+                <span class="editor-decoration">✿</span>
+            </div>
+
+            <form id="diaryForm">
+
+                <!-- ENTRY ID -->
+                <input type="hidden" id="entryId">
+
+                <!-- TITLE -->
+                <div class="form-group">
+                    <label for="entryTitle">Entry Title</label>
+
+                    <input
+                        type="text"
+                        id="entryTitle"
+                        name="title"
+                        placeholder="Give your memory a title..."
+                        maxlength="100"
+                        required
+                    >
+                </div>
+
+                <!-- DATE -->
+                <div class="form-group">
+                    <label for="entryDate">Date</label>
+
+                    <input
+                        type="date"
+                        id="entryDate"
+                        name="date"
+                        required
+                    >
+                </div>
+
+                <!-- MOOD -->
+                <div class="form-group">
+                    <label for="entryMood">How are you feeling today?</label>
+
+                    <select id="entryMood" name="mood" required>
+                        <option value="">Choose your mood</option>
+                        <option value="Happy">😊 Happy</option>
+                        <option value="Loved">🥰 Loved</option>
+                        <option value="Excited">🤩 Excited</option>
+                        <option value="Calm">😌 Calm</option>
+                        <option value="Grateful">💗 Grateful</option>
+                        <option value="Sad">😢 Sad</option>
+                        <option value="Tired">😴 Tired</option>
+                        <option value="Anxious">😟 Anxious</option>
+                        <option value="Angry">😠 Angry</option>
+                        <option value="Confused">😵 Confused</option>
+                    </select>
+                </div>
+
+                <!-- DIARY CONTENT -->
+                <div class="form-group">
+                    <div class="label-row">
+                        <label for="entryContent">Your Thoughts</label>
+                        <span class="character-count" id="characterCount">
+                            0 / 5000
+                        </span>
+                    </div>
+
+                    <textarea
+                        id="entryContent"
+                        name="content"
+                        rows="12"
+                        maxlength="5000"
+                        placeholder="Dear Diary,&#10;&#10;Today, I want to write about..."
+                        required
+                    ></textarea>
+
+                    <small class="input-hint">
+                        Write freely. There is no right or wrong way to express yourself.
+                    </small>
+                </div>
+
+                <!-- FORM ACTIONS -->
+                <div class="editor-actions">
+
+                    <button
+                        type="button"
+                        class="btn btn-secondary"
+                        id="clearDiaryForm"
+                    >
+                        Clear Form
+                    </button>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary"
+                        id="saveEntryButton"
+                    >
+                        Save Entry ♡
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- WRITING REMINDER -->
+        <section class="writing-reminder">
+            <span class="reminder-icon">♡</span>
+
+            <div>
+                <h3>Remember this</h3>
+                <p>
+                    Your feelings are valid. You can write about the
+                    happiest moments or the hardest days. This is your space.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2026 DearDiary. Made with love, just for you ♡</p>
+    </footer>
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top"
+    >
+        ↑
+    </button>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

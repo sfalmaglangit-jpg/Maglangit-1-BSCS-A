@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | DearDiary</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="settings-page">
+
+    <!-- HEADER -->
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-mark">♡</span>
+            <span>DearDiary</span>
+        </div>
+
+        <div class="topbar-right">
+            <span id="welcomeText">Welcome!</span>
+
+            <!-- THE ONLY LOG OUT BUTTON -->
+            <button
+                class="pill-button"
+                id="logoutButton"
+                type="button">
+                Log Out
+            </button>
+        </div>
+    </header>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-track">
+        <div class="progress-bar" id="readingProgress"></div>
+    </div>
+
+    <!-- PAGE LAYOUT -->
+    <div class="app-shell">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <p class="side-label">MENU</p>
+
+            <nav class="nav-list">
+                <a href="home.html" class="nav-link">
+                    <span>⌂</span>
+                    Home
+                </a>
+
+                <a href="home.html#write" class="nav-link">
+                    <span>✎</span>
+                    Write Diary
+                </a>
+
+                <a href="home.html#memories" class="nav-link">
+                    <span>♡</span>
+                    My Memories
+                </a>
+
+                <a href="home.html#about" class="nav-link">
+                    <span>✿</span>
+                    About
+                </a>
+
+                <a href="settings.html" class="nav-link active">
+                    <span>⚙</span>
+                    Settings
+                </a>
+            </nav>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main">
+
+            <div class="page-heading">
+                <p class="eyebrow">PERSONALIZE YOUR SPACE</p>
+                <h1>Settings</h1>
+                <p>
+                    Manage your account and customize your
+                    DearDiary experience.
+                </p>
+            </div>
+
+            <!-- ACCOUNT SETTINGS -->
+            <section class="panel settings-panel">
+
+                <h2 class="section-title">Your Account</h2>
+
+                <div class="setting-row">
+                    <div>
+                        <h3>Username</h3>
+                        <p>Your DearDiary account name.</p>
+                    </div>
+
+                    <span id="settingsUsername">User</span>
+                </div>
+
+                <div class="setting-row">
+                    <div>
+                        <h3>Diary Entries</h3>
+                        <p>The total number of entries you have written.</p>
+                    </div>
+
+                    <span id="settingsEntryCount">0</span>
+                </div>
+
+            </section>
+
+            <!-- APPEARANCE SETTINGS -->
+            <section class="panel settings-panel">
+
+                <h2 class="section-title">Appearance</h2>
+
+                <div class="setting-row">
+                    <div>
+                        <h3>Dark Mode</h3>
+                        <p>
+                            Switch between light and dark themes
+                            for your diary.
+                        </p>
+                    </div>
+
+                    <button
+                        class="theme-switch"
+                        id="themeToggle"
+                        type="button"
+                        aria-pressed="false">
+                        ☾ Turn on dark mode
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- STORAGE INFORMATION -->
+            <section class="panel settings-panel">
+
+                <h2 class="section-title">Diary Storage</h2>
+
+                <div class="storage-information">
+                    <p>
+                        Your diary entries and account information
+                        are saved in your browser's LocalStorage.
+                    </p>
+
+                    <p>
+                        Your entries will remain available in this
+                        browser unless its stored website data is cleared.
+                    </p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>
+            © <span id="currentYear"></span> DearDiary.
+            Made with ♡ for your thoughts.
+        </p>
+    </footer>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast"></div>
+
+    <!-- BACK TO TOP -->
+    <button
+        class="back-top"
+        id="backTop"
+        type="button"
+        aria-label="Back to top">
+        ↑
+    </button>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

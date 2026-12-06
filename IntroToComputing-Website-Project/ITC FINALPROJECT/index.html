@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5e8fa">
+    <meta name="description" content="DearDiary - Your Little Digital Journal">
+    <meta name="keywords" content="DearDiary, digital diary, online journal, personal journal, diary entries, memories, writing space" />
+    <meta name="author" content="Francis Ace L. Maglangit" />
+    <title>DearDiary | Your Little Digital Journal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <main class="auth-container">
+
+        <section class="auth-intro">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">♡</span>
+                <span>DearDiary</span>
+            </a>
+
+            <div class="auth-intro-content">
+                <span class="eyebrow">YOUR LITTLE DIGITAL JOURNAL</span>
+
+                <h1>Your thoughts deserve a beautiful place.</h1>
+
+                <p>
+                    A little space for your thoughts, feelings,
+                    memories, and everything in between.
+                </p>
+
+                <div class="auth-decoration">
+                    <span>✿</span>
+                    <span>♡</span>
+                    <span>✧</span>
+                </div>
+            </div>
+
+            <p class="auth-footer">
+                Made with love, just for you ♡
+            </p>
+        </section>
+
+        <section class="auth-form-section">
+
+            <div class="auth-card">
+
+                <div class="auth-heading">
+                    <span class="eyebrow">WELCOME TO DEARDIARY</span>
+                    <h2 id="authTitle">Welcome back!</h2>
+                    <p id="authDescription">
+                        Sign in to continue writing your story.
+                    </p>
+                </div>
+
+                <!-- LOGIN FORM -->
+                <form id="loginForm">
+
+                    <div class="form-group">
+                        <label for="loginUsername">Username</label>
+                        <input
+                            type="text"
+                            id="loginUsername"
+                            name="username"
+                            placeholder="Enter your username"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+
+                        <div class="password-wrapper">
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                name="password"
+                                placeholder="Enter your password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-toggle-password="loginPassword"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Sign In
+                    </button>
+
+                    <p class="auth-switch">
+                        Don't have an account?
+                        <button
+                            type="button"
+                            class="text-button"
+                            id="showRegister"
+                        >
+                            Create one
+                        </button>
+                    </p>
+
+                </form>
+
+                <!-- REGISTRATION FORM -->
+                <form id="registerForm" hidden>
+
+                    <div class="form-group">
+                        <label for="registerUsername">Username</label>
+                        <input
+                            type="text"
+                            id="registerUsername"
+                            name="username"
+                            placeholder="Choose a username"
+                            required
+                            minlength="3"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPassword">Password</label>
+
+                        <div class="password-wrapper">
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                name="password"
+                                placeholder="Create a password"
+                                required
+                                minlength="6"
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-toggle-password="registerPassword"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+                        </div>
+
+                        <small class="input-hint">
+                            Use at least 6 characters.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+
+                        <div class="password-wrapper">
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Enter your password again"
+                                required
+                                minlength="6"
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-toggle-password="confirmPassword"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Create Account
+                    </button>
+
+                    <p class="auth-switch">
+                        Already have an account?
+                        <button
+                            type="button"
+                            class="text-button"
+                            id="showLogin"
+                        >
+                            Sign In
+                        </button>
+                    </p>
+
+                </form>
+
+                <p class="auth-note">
+                    Your personal space, your own little world. ♡
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+   <script src="js/script.js"></script>
+
+</body>
+</html>
